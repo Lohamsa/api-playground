@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joke Generator — API Playground</title>
+  <meta name="description" content="Get random jokes delivered to you via the Official Joke API." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ── Navbar ──────────────────────────────────────────────── -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">🌐 API Playground</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="dog.html">🐶 Dog</a></li>
+      <li><a href="joke.html">😂 Jokes</a></li>
+      <li><a href="user.html">👤 User</a></li>
+      <li><a href="post.html">📝 Posts</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">☀️</button>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── Page Content ─────────────────────────────────────────── -->
+  <section class="feature-page">
+
+    <a href="index.html" class="back-link">← Back to Home</a>
+
+    <div class="page-header">
+      <span class="page-icon">😂</span>
+      <h1>Joke Generator</h1>
+      <p>Brighten your day with a random two-part joke from the Official Joke API</p>
+    </div>
+
+    <div class="api-card">
+
+      <!-- Error Banner -->
+      <div class="error-banner hidden" id="joke-error"></div>
+
+      <!-- Card Body -->
+      <div class="card-body" id="joke-card-body">
+
+        <!-- Placeholder -->
+        <div class="placeholder-state" id="joke-placeholder">
+          <span class="placeholder-icon">🎭</span>
+          <p>Click "Get Joke" for a laugh!</p>
+        </div>
+
+        <!-- Loader -->
+        <div class="loader-wrap hidden" id="joke-loader">
+          <div class="spinner"></div>
+          <p>Cooking up something funny…</p>
+        </div>
+
+        <!-- Result -->
+        <div class="result-content hidden" id="joke-result">
+          <div class="joke-wrap">
+            <p class="joke-setup" id="joke-setup"></p>
+            <p class="joke-punchline" id="joke-punchline"></p>
+          </div>
+        </div>
+
+      </div><!-- /card-body -->
+
+      <!-- Actions -->
+      <div class="card-actions">
+        <button class="btn btn-primary" onclick="getJoke()">
+          😂 Get Joke
+        </button>
+      </div>
+
+    </div><!-- /api-card -->
+  </section>
+
+  <!-- ── Footer ──────────────────────────────────────────────── -->
+  <footer class="footer">
+    Powered by <a href="https://official-joke-api.appspot.com" target="_blank" rel="noopener">Official Joke API</a>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="joke.js"></script>
+
+</body>
+</html>

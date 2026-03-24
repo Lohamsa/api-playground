@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random User — API Playground</title>
+  <meta name="description" content="Generate random user profiles with name, photo, email and location via RandomUser.me." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ── Navbar ──────────────────────────────────────────────── -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">🌐 API Playground</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="dog.html">🐶 Dog</a></li>
+      <li><a href="joke.html">😂 Jokes</a></li>
+      <li><a href="user.html">👤 User</a></li>
+      <li><a href="post.html">📝 Posts</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">☀️</button>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── Page Content ─────────────────────────────────────────── -->
+  <section class="feature-page">
+
+    <a href="index.html" class="back-link">← Back to Home</a>
+
+    <div class="page-header">
+      <span class="page-icon">👤</span>
+      <h1>Random User</h1>
+      <p>Generate a complete random identity — photo, name, email, and location</p>
+    </div>
+
+    <div class="api-card">
+
+      <!-- Error Banner -->
+      <div class="error-banner hidden" id="user-error"></div>
+
+      <!-- Card Body -->
+      <div class="card-body" id="user-card-body">
+
+        <!-- Placeholder -->
+        <div class="placeholder-state" id="user-placeholder">
+          <span class="placeholder-icon">🎲</span>
+          <p>Click "Get User" to meet someone new!</p>
+        </div>
+
+        <!-- Loader -->
+        <div class="loader-wrap hidden" id="user-loader">
+          <div class="spinner"></div>
+          <p>Finding someone for you…</p>
+        </div>
+
+        <!-- Result -->
+        <div class="result-content hidden" id="user-result">
+          <div class="user-profile-wrap">
+            <!-- Avatar image -->
+            <img class="user-avatar" id="user-avatar" alt="User avatar" />
+
+            <!-- User details -->
+            <div class="user-meta">
+              <h2 id="user-name"></h2>
+              <div class="user-meta-item">
+                <span class="icon">✉️</span>
+                <span id="user-email"></span>
+              </div>
+              <div class="user-meta-item">
+                <span class="icon">📍</span>
+                <span id="user-country"></span>
+              </div>
+              <div class="user-meta-item">
+                <span class="icon">🎂</span>
+                <span id="user-age"></span>
+              </div>
+              <div class="user-meta-item">
+                <span class="icon">📞</span>
+                <span id="user-phone"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /card-body -->
+
+      <!-- Actions -->
+      <div class="card-actions">
+        <button class="btn btn-primary" onclick="getUser()">
+          👤 Get User
+        </button>
+      </div>
+
+    </div><!-- /api-card -->
+  </section>
+
+  <!-- ── Footer ──────────────────────────────────────────────── -->
+  <footer class="footer">
+    Powered by <a href="https://randomuser.me" target="_blank" rel="noopener">RandomUser.me API</a>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="user.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Post Generator — API Playground</title>
+  <meta name="description" content="Fetch random placeholder blog posts from JSONPlaceholder for prototyping and testing." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ── Navbar ──────────────────────────────────────────────── -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">🌐 API Playground</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="dog.html">🐶 Dog</a></li>
+      <li><a href="joke.html">😂 Jokes</a></li>
+      <li><a href="user.html">👤 User</a></li>
+      <li><a href="post.html">📝 Posts</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">☀️</button>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── Page Content ─────────────────────────────────────────── -->
+  <section class="feature-page">
+
+    <a href="index.html" class="back-link">← Back to Home</a>
+
+    <div class="page-header">
+      <span class="page-icon">📝</span>
+      <h1>Post Generator</h1>
+      <p>Fetch a random placeholder post from JSONPlaceholder — great for UI prototyping</p>
+    </div>
+
+    <div class="api-card">
+
+      <!-- Error Banner -->
+      <div class="error-banner hidden" id="post-error"></div>
+
+      <!-- Card Body -->
+      <div class="card-body" id="post-card-body">
+
+        <!-- Placeholder -->
+        <div class="placeholder-state" id="post-placeholder">
+          <span class="placeholder-icon">📄</span>
+          <p>Click "Get Post" to load a random article!</p>
+        </div>
+
+        <!-- Loader -->
+        <div class="loader-wrap hidden" id="post-loader">
+          <div class="spinner"></div>
+          <p>Loading post…</p>
+        </div>
+
+        <!-- Result -->
+        <div class="result-content hidden" id="post-result">
+          <div class="post-wrap">
+            <span class="post-id-badge" id="post-id-badge"></span>
+            <h2 class="post-title" id="post-title"></h2>
+            <p class="post-body" id="post-body"></p>
+          </div>
+        </div>
+
+      </div><!-- /card-body -->
+
+      <!-- Actions -->
+      <div class="card-actions">
+        <button class="btn btn-primary" onclick="getPost()">
+          📝 Get Post
+        </button>
+      </div>
+
+    </div><!-- /api-card -->
+  </section>
+
+  <!-- ── Footer ──────────────────────────────────────────────── -->
+  <footer class="footer">
+    Powered by <a href="https://jsonplaceholder.typicode.com" target="_blank" rel="noopener">JSONPlaceholder API</a>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="post.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>API Playground — Explore Public APIs</title>
+  <meta name="description" content="Explore public APIs in a beautiful, modern playground. Try Dog Finder, Joke Generator, Random User, and Post Generator." />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ── Navbar ──────────────────────────────────────────────── -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">🌐 API Playground</a>
+
+    <!-- Desktop nav links -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="dog.html">🐶 Dog</a></li>
+      <li><a href="joke.html">😂 Jokes</a></li>
+      <li><a href="user.html">👤 User</a></li>
+      <li><a href="post.html">📝 Posts</a></li>
+    </ul>
+
+    <div class="nav-controls">
+      <!-- Theme toggle button -->
+      <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">☀️</button>
+      <!-- Hamburger menu for mobile -->
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── Hero ────────────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="hero-badge">✨ 4 Live Public APIs</div>
+    <h1>Your API Playground</h1>
+    <p>
+      Experiment with real public APIs — fetch random dogs, jokes,
+      user profiles, and posts — all in a click.
+    </p>
+  </section>
+
+  <!-- ── Feature Cards Grid ──────────────────────────────────── -->
+  <main class="page-wrapper" style="padding-top: 0;">
+    <h2 class="features-title">Choose a Feature</h2>
+
+    <div class="features-grid">
+
+      <!-- Dog Finder card -->
+      <a href="dog.html" class="feature-card" style="--card-gradient: linear-gradient(135deg,#f59e0b,#ef4444);">
+        <span class="card-icon">🐶</span>
+        <h3>Dog Finder</h3>
+        <p>Discover random dogs from hundreds of breeds using the Dog CEO API. Copy image URLs instantly.</p>
+        <span class="card-cta">Explore →</span>
+      </a>
+
+      <!-- Joke Generator card -->
+      <a href="joke.html" class="feature-card" style="--card-gradient: linear-gradient(135deg,#6366f1,#ec4899);">
+        <span class="card-icon">😂</span>
+        <h3>Joke Generator</h3>
+        <p>Get randomly generated two-part jokes to brighten your day from the Official Joke API.</p>
+        <span class="card-cta">Make me laugh →</span>
+      </a>
+
+      <!-- Random User card -->
+      <a href="user.html" class="feature-card" style="--card-gradient: linear-gradient(135deg,#10b981,#06b6d4);">
+        <span class="card-icon">👤</span>
+        <h3>Random User</h3>
+        <p>Generate complete random user profiles — name, photo, email, location, and more.</p>
+        <span class="card-cta">Meet someone →</span>
+      </a>
+
+      <!-- Post Generator card -->
+      <a href="post.html" class="feature-card" style="--card-gradient: linear-gradient(135deg,#3b82f6,#6366f1);">
+        <span class="card-icon">📝</span>
+        <h3>Post Generator</h3>
+        <p>Fetch random placeholder blog posts from JSONPlaceholder — great for prototyping UI.</p>
+        <span class="card-cta">Read a post →</span>
+      </a>
+
+    </div>
+  </main>
+
+  <!-- ── Footer ──────────────────────────────────────────────── -->
+  <footer class="footer">
+    Built with ❤️ using HTML, CSS &amp; JavaScript ·
+    <a href="https://dog.ceo" target="_blank" rel="noopener">Dog CEO</a> ·
+    <a href="https://official-joke-api.appspot.com" target="_blank" rel="noopener">Joke API</a> ·
+    <a href="https://randomuser.me" target="_blank" rel="noopener">RandomUser.me</a> ·
+    <a href="https://jsonplaceholder.typicode.com" target="_blank" rel="noopener">JSONPlaceholder</a>
+  </footer>
+
+  <!-- Shared JS (dark mode, navbar, helpers) -->
+  <script src="common.js"></script>
+
+</body>
+</html>
